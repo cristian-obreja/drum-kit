@@ -82,3 +82,16 @@ footer {
   text-decoration: none;
   color: #fff;
 }
+@media (max-width: 768px) {
+  .set {
+    text-align: center;
+  }
+  h1 {
+    font-size: 3.5rem;
+  }
+  .drum {
+    width: 120px;
+    height: 120px;
+    font-size: 3.5rem;
+  }
+}
